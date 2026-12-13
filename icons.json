@@ -1,0 +1,18 @@
+{
+  "name": "自建 Emby 图标包",
+  "description": "个人自建 Emby 服专用图标包，支持 Meridian、Fileball 等客户端通过 HTTPS 链接直接导入与刷新。",
+  "icons": [
+    {
+      "name": "Xiao",
+      "url": "https://raw.githubusercontent.com/chanhui800/emby-icons/main/icons/xiao-rounded.png"
+    },
+    {
+      "name": "Xiao-圆形",
+      "url": "https://raw.githubusercontent.com/chanhui800/emby-icons/main/icons/xiao-circle.png"
+    },
+    {
+      "name": "Xiao-方形",
+      "url": "https://raw.githubusercontent.com/chanhui800/emby-icons/main/icons/xiao-square.png"
+    }
+  ]
+}
